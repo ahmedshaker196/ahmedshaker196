@@ -18,6 +18,8 @@ mission: Build intelligent systems. Keep learning. Think security.
 
 ## `$ ls /system/toolkit`
 
+Tools I use and explore through projects, coursework and labs.
+
 ### 🧠 AI & Data Science
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark" alt="Python, PyTorch, Scikit-learn, OpenCV" height="48"/>
@@ -29,7 +31,7 @@ mission: Build intelligent systems. Keep learning. Think security.
 ![Ollama](https://img.shields.io/badge/Ollama-14202A?style=for-the-badge&logo=ollama&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-14202A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
 ![RAG](https://img.shields.io/badge/RAG-14202A?style=for-the-badge&logo=files&logoColor=59F9AE)
-![LLMs](https://img.shields.io/badge/Local%20LLMs-14202A?style=for-the-badge&logo=openai&logoColor=71E8FF)
+![LLMs](https://img.shields.io/badge/Local%20LLMs-14202A?style=for-the-badge&logoColor=71E8FF)
 
 ### 🛡️ Cybersecurity & Networking — learning and lab practice
 <p>
@@ -105,7 +107,7 @@ A Python implementation of the Connect 4 game.
 ## `$ git status --activity`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmedshaker196&show_icons=true&hide_border=true&bg_color=0D1720&title_color=59F9AE&icon_color=71E8FF&text_color=D2E2EC" alt="GitHub activity statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedshaker196&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1720&title_color=59F9AE&icon_color=71E8FF&text_color=D2E2EC" alt="GitHub activity statistics"/>
 </p>
 
 ## `$ connect --list`
