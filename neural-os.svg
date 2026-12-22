@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Shaker — NeuralOS</title>
+  <desc id="desc">AI engineer and cybersecurity learner. Animated terminal and neural network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1722"/><stop offset="1" stop-color="#06090d"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#0e625b" stop-opacity=".45"/><stop offset="1" stop-color="#0e625b" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#325464" stroke-opacity=".19"/></pattern>
+    <linearGradient id="accent"><stop stop-color="#59f9ae"/><stop offset="1" stop-color="#4ad7fa"/></linearGradient>
+    <style>
+      text{font-family:ui-monospace,Consolas,monospace}
+      .pulse{animation:pulse 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .flow{stroke-dasharray:5 11;animation:flow 2s linear infinite}
+      .cursor{animation:blink 1.2s steps(1) infinite}
+      .ring{transform-origin:792px 175px;animation:spin 24s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-32}}
+      @keyframes pulse{50%{opacity:.42}}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @media(prefers-reduced-motion:reduce){.pulse,.flow,.cursor,.ring{animation:none}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="358" rx="18" fill="url(#bg)" stroke="#304552" stroke-width="2"/>
+  <rect x="2" y="43" width="996" height="314" rx="16" fill="url(#grid)"/>
+  <circle cx="792" cy="175" r="165" fill="url(#halo)"/>
+  <path d="M2 43H998" stroke="#304552"/>
+  <circle cx="23" cy="22" r="5" fill="#ff6472"/><circle cx="40" cy="22" r="5" fill="#f6c76d"/><circle cx="57" cy="22" r="5" fill="#59f9ae"/>
+  <text x="500" y="27" text-anchor="middle" font-size="13" fill="#a0b4c7" letter-spacing="2">NEURAL_OS // DEVELOPER PROFILE</text>
+  <circle cx="941" cy="22" r="4" fill="#59f9ae" class="pulse"/>
+  <text x="953" y="26" font-size="11" fill="#59f9ae">LIVE</text>
+  <text x="37" y="81" font-size="15" fill="#59f9ae">ahmed@neural-os:~$ whoami</text>
+  <text x="35" y="142" font-size="55" font-weight="700" fill="#f0f6fc" letter-spacing="-3">AHMED SHAKER</text>
+  <rect x="38" y="155" width="446" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="38" y="189" font-size="21" fill="#71e8ff" font-weight="700">AI ENGINEER</text>
+  <text x="38" y="219" font-size="17" fill="#9db7c9">Cybersecurity &amp; Pentesting learner</text>
+  <text x="38" y="252" font-size="14" fill="#59f9ae">[ OK ]</text><text x="110" y="252" font-size="14" fill="#d2e2ec">Computer Science fundamentals</text>
+  <text x="38" y="276" font-size="14" fill="#59f9ae">[ OK ]</text><text x="110" y="276" font-size="14" fill="#d2e2ec">Intelligent systems &amp; software</text>
+  <path d="M584 65V297" stroke="#304552"/>
+  <g stroke="#266e75" fill="none">
+    <circle cx="792" cy="175" r="112" stroke-dasharray="2 7" class="ring"/><circle cx="792" cy="175" r="75" stroke-dasharray="17 6" class="ring"/>
+    <path d="M792 175L653 105M792 175L643 175M792 175L653 245M792 175L932 105M792 175L942 175M792 175L932 245" stroke-width="2"/>
+  </g>
+  <g stroke="#59f9ae" fill="none" stroke-width="1.8" class="flow">
+    <path d="M653 105L792 175M643 175H792M653 245L792 175M792 175L932 105M792 175H942M792 175L932 245"/>
+  </g>
+  <g fill="#0b1921" stroke="#438b91" stroke-width="1.5">
+    <circle cx="653" cy="105" r="25"/><circle cx="643" cy="175" r="25"/><circle cx="653" cy="245" r="25"/>
+    <circle cx="932" cy="105" r="25"/><circle cx="942" cy="175" r="25"/><circle cx="932" cy="245" r="25"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#b4e9e8" font-weight="bold">
+    <text x="653" y="110">ML</text><text x="643" y="180">LLM</text><text x="653" y="250">CV</text>
+    <text x="932" y="110">SEC</text><text x="942" y="180">NET</text><text x="932" y="250">OS</text>
+  </g>
+  <circle cx="792" cy="175" r="60" fill="#0a1a24" stroke="#71e8ff" stroke-width="2"/>
+  <circle cx="792" cy="175" r="51" fill="none" stroke="#59f9ae" opacity=".5" class="pulse"/>
+  <g fill="#edfdfd" text-anchor="middle"><text x="792" y="177" font-size="32" font-weight="bold">AI</text><text x="792" y="195" font-size="10" letter-spacing="1.1" fill="#71e8ff">NEURAL CORE</text></g>
+  <text x="792" y="294" text-anchor="middle" font-size="11" letter-spacing="1" fill="#9db7c9">INTELLIGENCE / SECURITY</text>
+  <rect x="20" y="312" width="960" height="29" rx="5" fill="#0c1820" stroke="#253b49"/>
+  <text x="37" y="331" font-size="13" fill="#59f9ae">ahmed@neural-os:~$</text>
+  <rect x="199" y="320" width="8" height="13" rx="1" fill="#59f9ae" class="cursor"/>
+  <text x="962" y="331" text-anchor="end" font-size="12" fill="#9db7c9">BUILD · LEARN · SECURE</text>
+</svg>
